@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": "v1.1",
+  "patchFile": "checklist.tmcpatch.json",
+  "coreFile": "jaskran_350_ADV1_CORE_ONLY.tme",
+  "finalName": "Jaskran_A350_ADV_v1.1.tme",
+  "targetPath": "dlc_aircraft_a350_1000/aircraft/a350_1000/checklist.tmc",
+  "originalBytes": 409366,
+  "originalSha256": "014a330f75dc4c3099ee33923ea5ba1594db89baa264c33a0819269203318f60",
+  "outputBytes": 664775,
+  "outputSha256": "71395d82f831cf12e771abf58775dbd34d6685b3baf5ed33908d7fce4cf99e1c",
+  "patchBytes": 364767,
+  "patchSha256": "944aefca7b4d34a15121248adf73f6b2da74e098690e5ea8645840c434497745",
+  "coreBytes": 161322,
+  "coreSha256": "411975129ba89136a923a16656656341ff0c3a11f5af2e052b3da9db45cf4892",
+  "coreEntries": 16,
+  "finalEntries": 17
+}

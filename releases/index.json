@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "status": "available",
+  "latest": "v1.1",
+  "releases": [
+    {
+      "version": "v1.1",
+      "approved": true,
+      "date": "2026-12-05",
+      "displayName": "A350 Dynamics v1.1",
+      "summary": "Cold & Dark control-surface resting positions and correction of the original A350 DLC FMC EFOB prediction.",
+      "notes": "The EFOB correction addresses the original A350 DLC FMC prediction, not a problem introduced by an earlier A350 Dynamics version. The v1.0 combined checklist is unchanged and reused without patching for returning users. Supporting flight-control and FMS fuel/power connections were also refined. New users can build locally using their purchased original DLC checklist.",
+      "catalogDownload": true,
+      "changes": {
+        "added": [
+          "Cold & Dark control-surface droop/tilt for elevators, inner/outer ailerons and rudder."
+        ],
+        "improved": [
+          "Corrected the original stock A350 FMC EFOB prediction: A350 Dynamics supplies the aircraft fuel predictor with the mod-linked cockpit FOB and displays the estimated fuel at destination."
+        ],
+        "fixed": []
+      },
+      "knownBehavior": "During gravity gear extension, L/G NOT LOCKED DOWN may appear briefly while the nose gear extends; in reported tests it clears at downlock.",
+      "upgradeSource": {
+        "checklistBytes": 664775,
+        "checklistSha256": "71395d82f831cf12e771abf58775dbd34d6685b3baf5ed33908d7fce4cf99e1c",
+        "entries": [
+          {
+            "path": "dlc_aircraft_a350_1000/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/controls.tmd",
+            "bytes": 886,
+            "sha256": "9e187f3990ea9c4f97268f388c4c6126952af7720ca8b64ce36c7fda8abc3cd4"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/graphics.tmd",
+            "bytes": 2206,
+            "sha256": "2ac1c23a50ce057aa47c32296e9d2b478b2ea74e1761ffdf98fe36ae47bf52cf"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/option.tmc",
+            "bytes": 132,
+            "sha256": "bca895a3dfafe2336ed53dfb1d8ad4ad0deba393535cc83e5dc54d2cef981816"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/parameters.tmd",
+            "bytes": 104195,
+            "sha256": "2c9f1b8eb7c819459363d54ea99aa82cb0adc37602fb8b85ec74c8543ee3b6cb"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system.tmd",
+            "bytes": 1432170,
+            "sha256": "ba05c49c1e3aba6b3ace81a29ff1c035cb2c670ed36392d1c6e5f905b2570885"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_clean.tmd",
+            "bytes": 10472,
+            "sha256": "7f624377d425b4d9fcecd5cb9aa3040d17d3b2d14a0a3cf66d0d863a8c9d7513"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_cold.tmd",
+            "bytes": 4051,
+            "sha256": "71f84f54249c57205a04306631daf5f4f0e875082c1e4b64399f0fb45ae000a6"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_flaps.tmd",
+            "bytes": 4255,
+            "sha256": "c82a60247891ad66f1aaa6f151863f743e0a549288f5cd0a4d4da04432a438b9"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_gear.tmd",
+            "bytes": 753,
+            "sha256": "941a9c34dce84b6f3f85ff1f011c5217076860888feabc5eaf992135bc629e71"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_landing.tmd",
+            "bytes": 10584,
+            "sha256": "4b0c616875ca7c73fe9f2453cc21bb6ff2d10c20f1fb87207b5a1979d56210d5"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_start.tmd",
+            "bytes": 3612,
+            "sha256": "c0c698336aa178ed0092fe3ba474dce83134ac5a56d1a23aca45cab5352d9e9e"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_takeoff.tmd",
+            "bytes": 10782,
+            "sha256": "0865b5c2d08b0b28e7744a91d1e8e44ef869c36f3c6e535091af8b1aa7419907"
+          }
+        ]
+      }
+    },
+    {
+      "version": "v1.0",
+      "approved": true,
+      "date": "2026-12-03",
+      "summary": "Initial public Android release of A350 Dynamics, extending the purchased A350-1000 DLC with interconnected aircraft systems.",
+      "notes": "The initial public version introduced the combined original-plus-custom ECAM checklist through the One-Step Patcher. Early development forum posts about missing indications do not describe the tested public release. The purchased A350 DLC remains unchanged.",
+      "displayName": "A350 Dynamics v1.0",
+      "changes": {
+        "added": [
+          "Interconnected fuel tanks, collectors, pumps, valves, feed rails, transfer, crossfeed and jettison",
+          "Fuel consumption, starvation and fuel-temperature responses",
+          "Hydraulic pressure, brake accumulators, braking and brake-temperature systems",
+          "Electrical supply and emergency-power dependencies",
+          "Flight-control computer logic, actuation availability and landing-gear behavior",
+          "Additional ECAM warnings, cautions, memos and associated procedures",
+          "Fuel-prediction and supporting cockpit system indications"
+        ],
+        "improved": [],
+        "fixed": []
+      },
+      "knownBehavior": "During gravity gear extension, L/G NOT LOCKED DOWN and its ECAM procedure may appear briefly while the nose gear is extending. In reported tests, they clear once the nose gear reaches downlock.",
+      "catalogDownload": false,
+      "upgradeSource": {
+        "checklistBytes": 664775,
+        "checklistSha256": "71395d82f831cf12e771abf58775dbd34d6685b3baf5ed33908d7fce4cf99e1c",
+        "entries": [
+          {
+            "path": "dlc_aircraft_a350_1000/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/controls.tmd",
+            "bytes": 886,
+            "sha256": "9e187f3990ea9c4f97268f388c4c6126952af7720ca8b64ce36c7fda8abc3cd4"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/graphics.tmd",
+            "bytes": 2206,
+            "sha256": "2ac1c23a50ce057aa47c32296e9d2b478b2ea74e1761ffdf98fe36ae47bf52cf"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/option.tmc",
+            "bytes": 132,
+            "sha256": "d6ef98729610d3b50624bfb3a37585e6a11b84e0317966cd43ddde3eb470ca5e"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/parameters.tmd",
+            "bytes": 103120,
+            "sha256": "2b11c658ccb07cab0790ffa7337cad94e5071d067ad2647e5c774791687b2fd2"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system.tmd",
+            "bytes": 1427199,
+            "sha256": "0592fe923b6c2f9e96d790543d7136b136a063fbe282c4e3f2eb0e36fbefce4d"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_clean.tmd",
+            "bytes": 10472,
+            "sha256": "7f624377d425b4d9fcecd5cb9aa3040d17d3b2d14a0a3cf66d0d863a8c9d7513"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_cold.tmd",
+            "bytes": 2963,
+            "sha256": "dce378e1f51c0949a63ae2509f28cbdae800fe0f71abf29f00d2ac56340a6917"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_flaps.tmd",
+            "bytes": 4255,
+            "sha256": "c82a60247891ad66f1aaa6f151863f743e0a549288f5cd0a4d4da04432a438b9"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_gear.tmd",
+            "bytes": 753,
+            "sha256": "941a9c34dce84b6f3f85ff1f011c5217076860888feabc5eaf992135bc629e71"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_landing.tmd",
+            "bytes": 10584,
+            "sha256": "4b0c616875ca7c73fe9f2453cc21bb6ff2d10c20f1fb87207b5a1979d56210d5"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_start.tmd",
+            "bytes": 2983,
+            "sha256": "c70306aeea07682360fcb83f8faff820d84eadda92e2b776f520e12aefe5c38a"
+          },
+          {
+            "path": "dlc_aircraft_a350_1000/aircraft/a350_1000/adv_v1/system_takeoff.tmd",
+            "bytes": 10782,
+            "sha256": "0865b5c2d08b0b28e7744a91d1e8e44ef869c36f3c6e535091af8b1aa7419907"
+          }
+        ]
+      }
+    }
+  ]
+}
